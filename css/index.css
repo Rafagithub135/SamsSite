@@ -32,3 +32,22 @@
     --fs-button: var(--fs-300);
 
 }
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--clr-title);
+    color: var(--clr-sand);
+}
+
+nav a {
+    color: var(--clr-sand);
+}
+
+nav a:hover {
+    color: var(--clr-accent-100);
+}
+
+nav a:active {
+    color: var(--clr-bg);
+}
